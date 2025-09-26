@@ -1,4 +1,4 @@
-import { FastifyRequest, FastifyReply } from 'fastify'
+import { FastifyRequest, FastifyReply } from 'fastify' // bug aqui
 import { knex } from '../database.js'
 
 export async function checkSessionIdExists(
